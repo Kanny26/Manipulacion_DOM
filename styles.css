@@ -1,0 +1,26 @@
+p {
+    color: red; 
+    font-size: 14px;
+}
+
+.parrafo {
+    color: green;
+    font-size: 16px
+}
+
+.bg {
+    background-color: rgb(250, 250, 209);
+}
+
+form .error {
+    border: 2px solid red;
+}
+
+div {
+    width: 200px;
+    height: 40px;
+    background-color: rgb(250, 250, 209);
+    text-align: center;
+    padding: 12px;
+}
+
